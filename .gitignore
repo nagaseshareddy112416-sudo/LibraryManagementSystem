@@ -1,0 +1,32 @@
+## Ignore Visual Studio temporary files, user settings, and cache
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Ignore build artifacts
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+## Ignore dotnet tool assets
+.dotnet/
+project.lock.json
+project.assets.json
+
+## Ignore user secrets and environment configuration
+appsettings.Development.json
+appsettings.local.json
+.env
+.env.*
+!.env.example
+
+## Ignore OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
